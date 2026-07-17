@@ -1,0 +1,366 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Lateef:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Red Hat Text", sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px;
+    position: absolute;
+    top:0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:30px;
+    color: #fff;
+    font-weight: 600;
+}
+li{
+    list-style: none;
+}
+.logo{
+    width: 150px;
+}
+ul button{
+    padding: 10px 20px;
+    border-radius: 1.5rem;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: "Lateef", serif;
+    font-size: 1.2rem;
+    color: hsl(212, 27%, 19%);
+}
+.s1{
+   
+    background-image: url("./images/desktop/image-header.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: column;
+}
+.s1 h1{
+    text-transform: uppercase;
+    font-family: "Lateef", serif;
+    font-size: 80px;
+    color: hsl(0, 100%, 100%);
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+    position: relative;
+    top:-10% ;
+}
+.s1 img{
+    position: relative;
+    top:-10% ;
+    
+}
+.s2{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    min-height: 600px;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+
+.info{
+    max-width: 430px;
+}
+
+.info h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: "Fraunces", serif;
+    font-style: normal;
+    font-weight: 900;
+    color: hsl(211, 23%, 26%);
+
+}
+
+
+.info p{
+    color: #808397;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.info a{
+    text-decoration: none;
+    color: #23303e;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+}
+.info a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 8px;
+    background: hsl(51, 93%, 55%);
+    opacity: .4;
+    border-radius: 4px;
+    z-index: -1;
+}
+.link .info a::after{
+    background: hsl(7, 99%, 70%);
+}
+
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.image{
+    position: relative;
+}
+.image .info{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    left: 23%;
+    bottom: 20%;
+    color: hsl(167, 40%, 24%);
+    
+}
+.image .info h3{
+    font-size: 25px;
+    font-family: "Fraunces", serif;
+    font-weight: 900;
+    margin-bottom: 0px;
+}
+.image .info p{
+    max-width: 400px;
+    margin: 20px auto 0;
+    text-align: center;
+    color: hsl(167, 34%, 41%);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.image .info2 h3{
+    color: hsl(198, 62%, 26%);
+}
+.image .info2 p{
+    color: hsl(198, 56%, 32%);
+}
+.s3{
+    padding: 100px 50px;
+    text-align: center;
+}
+.s3 h4{
+    color: hsl(210, 4%, 67%);
+    letter-spacing: 3px;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+    gap: 50px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.card img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.card p{
+    color:hsl(232, 10%, 55%);
+    max-width: 350px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+
+.card .name{
+    color: hsl(212, 27%, 19%);
+    margin-bottom: 5px;
+    font-family: "Fraunces", serif;
+    letter-spacing: 0;
+}
+.card-info p{
+    color: hsl(210, 4%, 67%);
+    font-size: 13px;
+}
+.s4{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+footer{
+    background: hsl(167, 47%, 60%);
+}
+.footer{
+    padding: 80px;
+    text-align: center;
+}
+.footer h4{
+    color: hsl(167, 40%, 24%);
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.footer .footer-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.footer ul li{
+    font-weight: 600;
+    color: hsl(167, 36%, 35%);
+}
+.footer .links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+ .menu{
+    display: none;
+} 
+
+@media (max-width:375px) {
+    .menu{
+        display: block;
+    }
+    .menu{
+        display:block;
+    }
+
+    .list{
+        position: fixed;
+        top: -100%;
+        left: 15%;
+        width: 70%;
+        background:#fff;
+        padding:20px;
+        display:flex;
+        flex-direction:column;
+        transition:.3s;
+    }
+
+    .list::before{
+        content:"";
+        position:absolute;
+        top:-25px;
+        right:0;
+
+        border-left:25px solid transparent;
+        border-bottom:25px solid #fff;
+    }
+
+    .list.active{
+        top:6rem;
+    }
+
+    nav ul{
+        position: fixed;
+        top: -100%;
+        width: 70%;
+        height: fit-content;
+        background:#fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.3s ease;
+        padding: 20px;
+        left: 15%;
+    }
+    nav ul li{
+        color: hsl(232, 10%, 55%);
+    }
+    nav ul.active {
+        top:6rem
+    }
+    nav{
+        padding: 20px;
+    }
+    .s2{
+        display: block;
+    }
+    .cards{
+        display: block;
+    }
+    .s1{
+        text-align: center;
+        
+    }
+    .s1 h1{
+        font-size: 40px;
+        letter-spacing: 5px;
+        left:0%;
+        letter-spacing: 0;
+        max-width: 320px;
+        font-family: "Fraunces", serif;
+        margin-bottom: 0;
+    }
+    .s1 img {
+    position: relative;
+     width: 30px;
+}
+.info h2 {
+    font-size: 26px;
+    text-align: center;
+}
+.info p {
+   text-align: center;
+}
+.info{
+    text-align: center;
+}
+.image .info {
+     left: 0%;
+}
+.image .info p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.1;
+    padding: 0px 12px;
+}
+.image .info h3 {
+    font-size: 20px;
+}
+.image .info  {
+    bottom: 10%;
+}
+ul button{
+    background: hsl(51, 100%, 49%);
+}
+}
